@@ -1,4 +1,3 @@
-import type { BunRequest } from "bun";
 import Elysia from "elysia";
 import authController from "./router/auth.controller";
 import generalController from "./router/general.controller";

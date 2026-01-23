@@ -1,0 +1,13 @@
+Here is a log of the errors I faced and how I solved them:
+
+1.  **Error:** `Directory '/home/grishma/Ideas/Procrastinator/Procrastinator' does not contain a Gradle build.`
+    *   **Solution:** I was in the wrong directory. I changed to the `android` directory to run the `gradlew` command.
+
+2.  **Error:** `[Reanimated] Your installed version of React Native (0.76.0) is not compatible with installed version of Reanimated (4.2.1).`
+    *   **Solution:** I downgraded `react-native-reanimated` to a version compatible with React Native `0.76.0`. I first tried `3.19.5` but that failed with another error. I then tried `3.16.0` which was successful. I also removed `react-native-worklets` which is not needed for `react-native-reanimated` v3.
+
+3.  **Error:** `npm error ERESOLVE could not resolve`
+    *   **Solution:** There was a dependency conflict with `prettier` and `prettier-plugin-tailwindcss`. I upgraded `prettier` to the latest version to resolve this.
+
+4.  **Error:** `[Reanimated] Unsupported React Native version. Please use 78. or newer.`
+    *   **Solution:** The version of `react-native-reanimated` I had installed (`3.19.5`) was not compatible with React Native `0.76.0`. I downgraded `react-native-reanimated` to `3.16.0` which is compatible with React Native `0.76.0`.
