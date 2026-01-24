@@ -21,7 +21,7 @@
 **/*.ipa
 **/*.xcuserstate
 **/**/.xcode.env.local
-
+**/android/app/google-services.json
 # Android/IntelliJ
 #
 **/build/
